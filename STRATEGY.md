@@ -42,3 +42,5 @@ Expected output:
 After six years jangling in your pocket while you open everything with your thumb, I locked myself in to see if you'd finally knock for me instead of the spare under the mat.
 174 characters
 ```
+
+Validated locally before submission.
